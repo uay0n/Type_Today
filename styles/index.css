@@ -1,0 +1,80 @@
+/* type_today */
+main {
+    background-image: url(../images/home.jpg);
+    background-size: 100% auto;
+    background-position: center;
+    width: 393px;
+    min-height: 852px;
+    margin: 0 auto;
+    position: relative;
+}
+main .top {
+    padding-top: 120px;
+    margin-bottom: 200px;
+}
+main .top h1 {
+    font-family: 'OkMallangB';
+    font-size: 4.063em;
+    color: #2973C5;
+    text-align: center;
+    margin-bottom: 10px;
+}
+main .top p {
+    font-size: 1.875em;
+    text-align: center;
+}
+main .bottom {
+    text-align: center; 
+}
+main .bottom .check {}
+main .bottom .check .user_mbti {
+    background-color: #a2ccf2;
+    border: 1px solid white;
+    border-radius: 50px;
+    width: 250px; height: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+main .bottom .check .user_mbti::placeholder{color: rgba(0,0,0,0.5);}
+main .bottom .check .user_mbti:focus{background-color: #f5f5f5; font-weight: 600;}
+main .bottom .check .today_btn {}
+main .bottom .check .today_btn * {
+    background-color: white;
+    width: 60px; height: 60px;
+    border: 1px solid #a2ccf2;
+    font-size: 0.875em;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+main .bottom .recom_music {}
+main .bottom .recom_music p {
+    font-size: 1.625em;
+    margin-bottom: 5px;
+}
+main .bottom .recom_music button {
+    font-family: 'OkMallangB';
+    color: #2973C5;
+    font-size: 2.188em;
+}
+main .popup {
+    position: absolute; right: 95px; bottom: 350px;
+    width: 200px; height: 160px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 44px 0 ;
+}
+main .popup * {
+    text-align: center;
+}
+main .popup .title {
+    padding-bottom: 20px;
+    font-size: 0.875em;
+}
+main .popup .title .mbti {font-weight: 600;}
+main .popup .title .lucky {font-family: 'Mona12 Emoji';}
+main .popup .content {
+    font-size: 0.75em;
+    line-height : 1.3
+}
